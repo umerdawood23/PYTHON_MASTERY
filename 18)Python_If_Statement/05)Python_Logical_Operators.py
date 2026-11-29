@@ -27,3 +27,13 @@ if a > b and c > a:
 
 if a > b or a > c:
     print("1 Condition is True that is a>b!")
+
+
+username = "Tobias"
+password = "secret123"
+is_verified = True
+
+if username and password and is_verified:
+  print("Login successful")
+else:
+  print("Login failed")
