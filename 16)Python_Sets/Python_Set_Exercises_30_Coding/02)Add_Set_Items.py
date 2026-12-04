@@ -8,3 +8,7 @@ print(thisset)
 thisset_1 = {"E,","F"}
 thisset.update(thisset_1)
 print(thisset)
+
+this_list = ["Apple", "Banana"]
+thisset.update(this_list)
+print(thisset)
