@@ -4,3 +4,7 @@ using the .add method"""
 thisset = {"A", "B", "C"}
 thisset.add("D")
 print(thisset)
+
+thisset_1 = {"E,","F"}
+thisset.update(thisset_1)
+print(thisset)
