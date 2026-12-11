@@ -3,3 +3,12 @@ Set_2 = {5,6,7,8}
 
 set_3 = Set_1.union(Set_2)
 print(set_3)
+
+set_3 = Set_1 | Set_2
+print(set_3)
+
+"""The update() method inserts new items from one set into another set
+It does not create a new but updates the original set"""
+
+Set_1.update(Set_2)
+print(Set_1)
