@@ -19,3 +19,5 @@ print(Set_1)
 
 Set_1.intersection_update(Set_2)
 print(Set_1)
+Set_3 = Set_1.difference(Set_2)
+print(Set_3)
